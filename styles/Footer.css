@@ -1,0 +1,14 @@
+.footer {
+  text-align: center;
+  padding: 10px;
+  background: linear-gradient(90deg, #2c2c54 0%, #483d8b 100%);
+  color: #ffffff;
+  position: relative;
+  bottom: 0;
+  width: 1845px;
+  border-radius: 0 0 8px 8px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

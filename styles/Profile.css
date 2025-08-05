@@ -1,0 +1,7 @@
+.profile-container {
+  background: linear-gradient(135deg, #2c2c54 0%, #43437a 100%);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  margin-bottom: 40px;
+}

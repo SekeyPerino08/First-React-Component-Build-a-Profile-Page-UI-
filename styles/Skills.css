@@ -1,0 +1,25 @@
+.skills {
+  margin-bottom: 30px;
+}
+
+.skills h2 {
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+
+.skills ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills li {
+  background: linear-gradient(45deg, #4b5e8e 0%, #7f9cf5 100%);
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 18px;
+  font-size: 1em;
+}

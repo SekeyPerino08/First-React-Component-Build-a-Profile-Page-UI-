@@ -1,0 +1,18 @@
+.about-me {
+  background: linear-gradient(135deg, #25253b 0%, #3b3b5e 100%);
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.about-me h2 {
+  color: #ffffff;
+  margin-top: 0;
+  font-size: 1.8em;
+}
+
+.about-me p {
+  line-height: 1.8;
+  color: #d1d5db;
+  font-size: 1.1em;
+}

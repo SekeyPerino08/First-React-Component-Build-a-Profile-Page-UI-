@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #121212;
+}
+
+.app-container {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f 0%, #2c2c54 100%);
+  min-height: 100vh;
+  color: #e0e0e0;
+  width: 100%;
+  box-sizing: border-box;
+}
